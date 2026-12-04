@@ -4,26 +4,25 @@
    "login": "PUSHPAK-JAISWAL",
    "name": "Pushpak Jaiswal",
    "avatarUrl": "https://avatars.githubusercontent.com/u/149317014?u=1f086c14c610bcf8746141a62a6476db6172c08b&v=4",
-   "score": 62,
+   "score": 65.1,
    "grade": "B",
    "country": "India",
    "languages": [
     "Java",
     "Python",
     "TypeScript",
+    "V",
     "Jupyter Notebook",
     "HTML",
-    "V",
     "JavaScript",
     "CSS"
    ],
-   "lastMergedAt": "2026-11-07T05:30:41Z",
-   "issuedAt": "2026-11-08T06:41:33.503Z",
-   "counted": 47,
-   "projects": 20,
-   "store": "central",
-   "refreshFailedAt": "2026-11-14T10:33:43.168Z"
+   "lastMergedAt": "2026-11-24T22:55:17Z",
+   "issuedAt": "2026-12-04T06:15:36.664Z",
+   "counted": 60,
+   "projects": 23,
+   "store": "profile"
   }
  ],
- "updatedAt": "2026-11-08T06:41:33.503Z"
+ "updatedAt": "2026-12-04T06:15:36.664Z"
 }
